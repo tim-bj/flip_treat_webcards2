@@ -1,0 +1,18 @@
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: #ffffff;
+  --secondary: #1d0212;
+  --tertiary: #b816b8; /*#3a96dd;*/
+  --page: #ffffff;
+  --onprimary: #664300;
+  --onsecondary: #ebebeb;
+  --ontertiary: #e0e0e0;
+  --onpage: #000000;
+  --detail: #9e9c9b;
+  --detail2: #202020;
+
+  --body-font: 1.1rem Jersey+25, sans-serif;
+  --header-font: lighter 3rem Jersey+25, sans-serif;
+  --title-font: lighter 2rem Jersey+25, sans-serif;
+}
